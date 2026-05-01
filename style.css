@@ -1,0 +1,55 @@
+*{
+    box-sizing: border-box;
+    padding: 0%;
+    margin: 0%;
+}
+
+.container{
+    display: flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-direction: row;
+    background-color:lightpink;
+}
+
+.logo{
+    color:darkred;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: large;
+    display: inline-block;
+    padding: 15px;
+}
+
+.logo:hover{
+    color: linen;
+}
+
+
+.navlink{
+    text-decoration: none;
+    list-style: none;
+    gap:30px;
+    display: flex;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color:darkred;
+}
+
+.navlink:hover{
+    cursor: pointer;
+    color: linen;
+}
+
+.btn{
+    padding: 6px 13px;
+    margin: 5px;
+    border:none;
+    background-color:linen;
+    color:black;
+    
+}
+
+.btn:hover{
+    cursor: pointer;
+    background-color:deeppink;
+}
+
